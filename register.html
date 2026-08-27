@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - Deep Sea Station</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="background"></div>
+
+  <div class="login-container">
+    <form action="#" method="post">
+      <h1>Register</h1>
+
+      <!-- Username -->
+      <label for="nama_lengkap">Nama Lengkap</label>
+      <input
+        type="text"
+        id="nama_lengkap"
+        name="nama_lengkap"
+        placeholder="Masukkan Nama Lengkap"
+        required
+      />
+
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Masukkan Username"
+        required
+      />
+
+       <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Masukkan Email"
+        required
+      />
+
+      <!-- Password -->
+      <label for="password">Kata Sandi</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Masukkan Kata Sandi"
+        required
+      />
+
+      <!-- Konfirmasi Password -->
+      <label for="confirm-password">Konfirmasi Kata Sandi</label>
+      <input
+        type="password"
+        id="confirm-password"
+        name="confirm_password"
+        placeholder="Masukkan Kembali Kata Sandi"
+        required
+      />
+
+      <!-- Tanggal Lahir -->
+      <label for="tanggal-lahir">Tanggal Lahir</label>
+      <input
+        type="date"
+        id="tanggal-lahir"
+        name="tanggal_lahir"
+        required
+      />
+
+      <!-- Jenis Kelamin -->
+      <label>Jenis Kelamin</label>
+      <div class="gender">
+        <input
+          type="radio"
+          id="perempuan"
+          name="jenis_kelamin"
+          value="Perempuan"
+          required
+        />
+        <label for="perempuan">Perempuan</label>
+
+        <input
+          type="radio"
+          id="laki-laki"
+          name="jenis_kelamin"
+          value="Laki-Laki"
+        />
+        <label for="laki-laki">Laki-Laki</label>
+      </div>
+
+      <!-- Kelas -->
+      <label for="kelas">Kelas</label>
+      <select id="kelas" name="kelas" required>
+        <option value="" disabled selected>Pilih Kelas</option>
+        <option value="XI PPLG 1">XI PPLG 1</option>
+        <option value="XI PPLG 2">XI PPLG 2</option>
+        <option value="XI PPLG 3">XI PPLG 3</option>
+        <option value="XI PPLG 4">XI PPLG 4</option>
+        <option value="XI PPLG 5">XI PPLG 5</option>
+      </select>
+
+    <!-- Alamat -->
+      <label for="alamat">Alamat</label>
+      <textarea
+        id="alamat"
+        name="alamat"
+        rows="4"
+        placeholder="Masukkan Alamat"
+        required
+      ></textarea>
+
+      
+      <div class="agreement">
+        <input
+          type="checkbox"
+          id="syarat"
+          name="syarat"
+          required
+        />
+        <label for="syarat">
+          Saya menyetujui syarat dan ketentuan yang berlaku
+        </label>
+      </div>
+      
+        
+    
+      <!-- Ganti tombol daftar menjadi seperti ini -->
+      <button type="button" onclick="cekRegister()">Daftar</button>
+
+      <p>
+        Sudah memiliki akun?
+        <a href="index.html">Login di sini</a>
+      </p>
+      <script src="script.js"></script>
+</body>
+</html>
